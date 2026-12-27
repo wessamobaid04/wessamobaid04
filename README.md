@@ -9,7 +9,7 @@
 
 I'm a fourth-year Computer Science student at Elsewedy University of Technology. My focus is AI, and I also build the software around it: mobile apps, backends, security tools and embedded devices.
 
-[LinkedIn](https://www.linkedin.com/in/wesam-obaid) · [wessam.obaid04@gmail.com](mailto:wessam.obaid04@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/wessam-obaid-aa4590425) · [wessam.obaid04@gmail.com](mailto:wessam.obaid04@gmail.com)
 
 ## What I do
 

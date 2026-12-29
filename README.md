@@ -26,7 +26,7 @@ I'm a fourth-year Computer Science student at Elsewedy University of Technology.
 A platform that drafts chest X-ray reports for a doctor to edit and approve. Graduation project with a team of nine, and I work on the AI and the data. In development, and not clinically validated.
 
 - **Data** · We cleaned three public datasets from 351,562 studies down to 168,331, and split them so no patient appears in both training and test.
-- **Models** · We fine-tune open medical models with LoRA, and compare MedGemma, CheXagent and Lingshu on the same 1,500 test images.
+- **Models** · I fine-tuned Microsoft's UniRG-CXR with LoRA on the FORA dataset. On 3,000 unseen studies, accuracy rose from 54.0% to 63.8%, and detection of abnormal cases from 43.5% to 57.3%.
 - **Evaluation** · We count the diseases a report misses, not only how well it reads. That decides which version we keep.
 
 `Python` `PyTorch` `Transformers` `LoRA` `Kaggle` `Modal`
